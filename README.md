@@ -11,8 +11,9 @@ https://5zj7b6nfrw-sketch.github.io/xmas-tree/upload.html
 ## 使用说明
 
 - 这是一张个人圣诞贺卡，欢迎打开链接查看、分享给朋友。
-- 未经作者许可，请勿复制、修改、二次分发本页面的代码，也请勿用于任何商业用途或违法用途。
-- 作者保留全部权利，详见 LICENSE 文件。
+- 欢迎二创：你可以改这个页面、做自己的版本，但请注明这是改编版本，不要冒充原版。
+- 改编版本与原作者无关：原作者不对他人的改编版本负责。
+- 请勿用于任何违法用途。
 
 ---
 
@@ -29,5 +30,8 @@ Just open the link — no download, no sign-up.
 ## Terms of use
 
 - This is a personal Christmas greeting card. You are welcome to open the link and share it with friends.
-- Without the author's permission, please do not copy, modify, or redistribute the code, and do not use it for any commercial or unlawful purpose.
-- All rights reserved. See the LICENSE file for details.
+- Derivative works are welcome: you may remix this page and make your own version, but please mark it clearly as a modified version and do not present it as the original.
+- The author is not responsible for anyone else's modified version.
+- Do not use it for any unlawful purpose.
+
+Licensed under the MIT License. See the LICENSE file for details.
